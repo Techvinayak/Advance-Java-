@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="src" path="JWTSecurityUsingdatabse/src/main/java"/>
+	<classpathentry kind="src" path="JWTSecurityUsingdatabse/src/test/java"/>
+	<classpathentry kind="src" path="microwebservices/CategoryRestWebService/src/main/java"/>
+	<classpathentry kind="src" path="microwebservices/CategoryRestWebService/src/test/java"/>
+	<classpathentry kind="src" path="microwebservices/MyEurekaServer/src/main/java"/>
+	<classpathentry kind="src" path="microwebservices/MyEurekaServer/src/test/java"/>
+	<classpathentry kind="src" path="microwebservices/ProductRestWebservice/src/main/java"/>
+	<classpathentry kind="src" path="microwebservices/ProductRestWebservice/src/test/java"/>
+	<classpathentry kind="lib" path="microwebservices/MyEurekaServer/target/MyEurekaServer-0.0.1-SNAPSHOT.jar"/>
+	<classpathentry kind="output" path="JWTSecurityUsingdatabse/target/classes"/>
+</classpath>
